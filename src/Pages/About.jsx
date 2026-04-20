@@ -4,6 +4,7 @@
 
 import React, { useState, useEffect } from 'react';
 import { values, teamMembers, projectGallery } from '../data/mockData';
+import { bannerImages } from '../data/mockData';
 
 const About = () => {
   const [count1, setCount1] = useState(0);
@@ -58,7 +59,7 @@ const About = () => {
               Today, Verdant Homes stands as a beacon of change in the real estate industry, proving that luxury and sustainability can coexist beautifully.
             </p>
           </div>
-          <div className="space-y-4">
+          {/* <div className="space-y-4">
             <div 
               className="h-64 rounded-2xl shadow-lg"
               style={{ background: 'linear-gradient(135deg, #2d5016 0%, #4a8c2a 100%)' }}
@@ -73,7 +74,30 @@ const About = () => {
                 style={{ background: 'linear-gradient(135deg, #3d2817 0%, #8b5a3c 100%)' }}
               />
             </div>
-          </div>
+          </div> */}
+          <div className="space-y-4">
+
+  {/* BIG IMAGE */}
+  <div
+    className="h-64 rounded-2xl shadow-lg bg-cover bg-center"
+    style={{ backgroundImage: `url(${bannerImages.large})` }}
+  />
+
+  {/* SMALL IMAGES */}
+  <div className="grid grid-cols-2 gap-4">
+
+    <div
+      className="h-40 rounded-xl shadow-lg bg-cover bg-center"
+      style={{ backgroundImage: `url(${bannerImages.small1})` }}
+    />
+
+    <div
+      className="h-40 rounded-xl shadow-lg bg-cover bg-center"
+      style={{ backgroundImage: `url(${bannerImages.small2})` }}
+    />
+
+  </div>
+</div>
         </div>
 
         {/* Stats Section */}

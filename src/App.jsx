@@ -20,7 +20,7 @@ export default function App() {
       {/* GLOBAL STYLES */}
       <style>{`
         * {
-          margin: 0;
+          margin: 5px;
           padding: 0;
           box-sizing: border-box;
         }
@@ -86,7 +86,7 @@ export default function App() {
       <Navbar currentPage={currentPage} setCurrentPage={setCurrentPage} />
 
       {/* NAVBAR SPACER - IMPORTANT! */}
-      <div className="h-20"></div>
+      <div className="h-10"></div>
 
       {/* PAGES */}
       <main className="flex-1">

@@ -12,7 +12,7 @@ const Navbar = ({ currentPage, setCurrentPage }) => {
   return (
    <nav className="fixed w-full top-0 z-50 bg-white border-b-2 border-emerald-100 shadow-xl">
       <div className="max-w-full mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-20">
+        <div className="flex justify-between items-center h-10">
           <div 
             onClick={() => setCurrentPage('Home')}
             className="flex items-center gap-3 cursor-pointer group"

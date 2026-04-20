@@ -29,10 +29,33 @@ const Footer = ({ setCurrentPage }) => {
           <div>
             <h4 className="font-bold text-lg mb-4">Follow Us</h4>
             <div className="flex gap-4 text-sm">
-              <a href="#" className="hover:text-emerald-300 transition-colors">Facebook</a>
-              <a href="#" className="hover:text-emerald-300 transition-colors">Instagram</a>
-              <a href="#" className="hover:text-emerald-300 transition-colors">Twitter</a>
-            </div>
+  <a
+    href="https://www.facebook.com"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="hover:text-emerald-300 transition-colors"
+  >
+    Facebook
+  </a>
+
+  <a
+    href="https://www.instagram.com"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="hover:text-emerald-300 transition-colors"
+  >
+    Instagram
+  </a>
+
+  <a
+    href="https://twitter.com"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="hover:text-emerald-300 transition-colors"
+  >
+    Twitter
+  </a>
+</div>
           </div>
         </div>
         

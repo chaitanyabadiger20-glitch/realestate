@@ -31,7 +31,7 @@ const Contact = ({ setCurrentPage }) => {
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-25 mb-12">
           {/* Contact Info Cards */}
-          <div className="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition-all">
+          <div className="bg-gray rounded-2xl shadow-lg p-8 hover:shadow-xl transition-all">
             <Phone className="w-12 h-12 text-emerald-600 mb-4" />
             <h3 className="text-xl font-bold text-gray-800 mb-2">Call Us</h3>
             <p className="text-gray-600 mb-4">Available Monday - Saturday, 9AM - 6PM</p>
@@ -135,10 +135,17 @@ const Contact = ({ setCurrentPage }) => {
             {branches.map((branch, idx) => (
               <div key={idx} className="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition-all">
                 <h3 className="text-xl font-bold text-gray-800 mb-4">{branch.location}</h3>
-                <p className="text-gray-600 mb-2 flex items-start gap-3">
-                  <MapPin className="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  {branch.address}
-                </p>
+                <a
+  href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(branch.address)}`}
+  target="_blank"
+  rel="noopener noreferrer"
+  className="text-gray-600 mb-2 flex items-start gap-3 hover:text-emerald-600"
+>
+  <MapPin className="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" />
+  <span className="hover:underline">
+    {branch.address}
+  </span>
+</a>
                 <p className="text-gray-600 flex items-center gap-3">
                   <Phone className="w-5 h-5 text-emerald-600" />
                   {branch.phone}

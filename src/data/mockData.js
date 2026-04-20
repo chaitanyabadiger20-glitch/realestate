@@ -256,7 +256,7 @@ export const testimonials = [
 export const galleryImages = [
   "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80",
   "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=800&q=80",
-  "https://images.unsplash.com/photo-1600607687645-6be0ce8b7cf0?w=800&q=80",
+  "https://tse2.mm.bing.net/th/id/OIP.XbreW-rLViq3O48rtcYeLQHaE8?pid=Api&h=220&P=0",
   "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&q=80"
 ];
 
@@ -305,7 +305,7 @@ export const teamMembers = [
 export const projectGallery = [
   "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80",
   "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=800&q=80",
-  "https://images.unsplash.com/photo-1600607687645-6be0ce8b7cf0?w=800&q=80",
+  "https://tse1.mm.bing.net/th/id/OIP.hvEZxvrA9t1EA5kDgWwuOgHaHa?pid=Api&h=220&P=0",
   "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&q=80"
 ];
 
@@ -332,3 +332,8 @@ export const branches = [
     hours: "Mon - Sat: 9AM - 7PM"
   }
 ];
+export const bannerImages = {
+  large: "https://tse4.mm.bing.net/th/id/OIP.OTraLZIT9N98YwJ1N6rVsAHaEK?pid=Api&h=220&P=0",
+  small1: "https://tse3.mm.bing.net/th/id/OIP.tICMcCXEirtqzpphZYEpAgHaE8?pid=Api&h=220&P=0",
+  small2: "https://graphicsfamily.com/wp-content/uploads/edd/2023/03/Free-Modern-Real-Estate-Social-Media-Post-Design-Template.jpg",
+};
