@@ -20,7 +20,7 @@ const PropertyDetail = ({ selectedProperty, setCurrentPage }) => {
   };
 
   return (
-    <div className="pt-36 pb-20 bg-gradient-to-b from-white via-emerald-50 to-white">
+    <div className="pt-0 pb-20 bg-gradient-to-b from-white via-emerald-50 to-white">
       <div className="max-w-6xl mx-auto px-4">
         {/* Header */}
         <button

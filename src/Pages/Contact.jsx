@@ -22,14 +22,14 @@ const Contact = ({ setCurrentPage }) => {
   };
 
   return (
-    <div className="pt-36 pb-20 bg-gradient-to-b from-white via-emerald-50 to-white">
+    <div className="pt-0 pb-20 bg-gradient-to-b from-white via-emerald-50 to-white">
       <div className="max-w-7xl mx-auto px-4">
         <h1 className="text-5xl font-bold mb-2 text-center">
           <span className="bg-gradient-to-r from-emerald-700 to-green-600 bg-clip-text text-transparent">Get In Touch</span>
         </h1>
         <p className="text-gray-600 text-center mb-12">We're here to help. Reach out anytime.</p>
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-25 mb-12">
           {/* Contact Info Cards */}
           <div className="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition-all">
             <Phone className="w-12 h-12 text-emerald-600 mb-4" />

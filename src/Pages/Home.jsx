@@ -1,6 +1,5 @@
 // src/pages/Home.jsx
 // Home page with hero, search, featured properties, testimonials, gallery
-// ORIGINAL APP.JSX LINES: 309-482 (Home component)
 
 import React, { useState } from 'react';
 import { ChevronRight, MapPin, DollarSign, Search, Leaf, Wifi, Zap, Star, ArrowRight } from 'lucide-react';
@@ -16,16 +15,16 @@ const Home = ({ setCurrentPage, setSelectedProperty }) => {
   };
 
   return (
-    <div className="pt-36 bg-gradient-to-b from-white via-emerald-50 to-white">
+    <div className="bg-gradient-to-b from-white via-emerald-50 to-white">
       {/* Hero Section */}
-      <div className="relative overflow-hidden">
+      <div className="relative overflow-hidden pt-12">
         <div className="absolute inset-0 opacity-10 pointer-events-none">
           <div className="absolute top-20 left-10 w-72 h-72 bg-emerald-400 rounded-full mix-blend-multiply filter blur-3xl"></div>
           <div className="absolute top-40 right-20 w-72 h-72 bg-green-400 rounded-full mix-blend-multiply filter blur-3xl"></div>
           <div className="absolute -bottom-8 left-1/2 w-72 h-72 bg-emerald-300 rounded-full mix-blend-multiply filter blur-3xl"></div>
         </div>
 
-        <div className="relative max-w-7xl mx-auto px-4 py-32 text-center">
+        <div className="relative max-w-7xl mx-auto px-4 py-12 text-center">
           <h1 className="text-6xl md:text-7xl font-bold mb-6 animate-fadeInUp">
             <span className="bg-gradient-to-r from-emerald-700 via-green-600 to-emerald-600 bg-clip-text text-transparent">Find Your</span>
             <br />
@@ -37,8 +36,8 @@ const Home = ({ setCurrentPage, setSelectedProperty }) => {
           </p>
 
           {/* Search Panel */}
-          <div className="bg-white rounded-2xl shadow-2xl p-8 max-w-4xl mx-auto mb-16 animate-fadeInUp opacity-0" style={{animation: 'fadeInUp 0.8s ease-out 0.4s forwards'}}>
-            <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
+          <div className="bg-white rounded-2xl shadow-2xl p-6 max-w-5xl mx-auto mb-16 animate-fadeInUp opacity-0" style={{animation: 'fadeInUp 0.8s ease-out 0.4s forwards'}}>
+            <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
               <div>
                 <label className="block text-sm font-semibold text-gray-700 mb-2">Location</label>
                 <div className="relative">
@@ -112,7 +111,7 @@ const Home = ({ setCurrentPage, setSelectedProperty }) => {
       </div>
 
       {/* Featured Properties Preview */}
-      <div className="max-w-7xl mx-auto px-4 py-20">
+      <div className="max-w-7xl mx-auto px-4 py-32">
         <h2 className="text-4xl font-bold text-center mb-12">
           <span className="bg-gradient-to-r from-emerald-700 to-green-600 bg-clip-text text-transparent">Featured Selections</span>
         </h2>
@@ -164,7 +163,7 @@ const Home = ({ setCurrentPage, setSelectedProperty }) => {
       </div>
 
       {/* Testimonials Section */}
-      <div className="max-w-7xl mx-auto px-4 py-20">
+      <div className="max-w-7xl mx-auto px-4 py-32">
         <h2 className="text-4xl font-bold text-center mb-12">
           <span className="bg-gradient-to-r from-emerald-700 to-green-600 bg-clip-text text-transparent">What Our Clients Say</span>
         </h2>
@@ -194,7 +193,7 @@ const Home = ({ setCurrentPage, setSelectedProperty }) => {
       </div>
 
       {/* Gallery Section */}
-      <div className="max-w-7xl mx-auto px-4 py-20">
+      <div className="max-w-7xl mx-auto px-4 py-32">
         <h2 className="text-4xl font-bold text-center mb-12">
           <span className="bg-gradient-to-r from-emerald-700 to-green-600 bg-clip-text text-transparent">Property Gallery</span>
         </h2>
@@ -213,7 +212,7 @@ const Home = ({ setCurrentPage, setSelectedProperty }) => {
       </div>
 
       {/* Why Choose Us Section */}
-      <div className="bg-gradient-to-r from-emerald-50 to-green-50 py-20">
+      <div className="bg-gradient-to-r from-emerald-50 to-green-50 py-32">
         <div className="max-w-7xl mx-auto px-4">
           <h2 className="text-4xl font-bold text-center mb-12">
             <span className="bg-gradient-to-r from-emerald-700 to-green-600 bg-clip-text text-transparent">Why Choose Verdant Homes</span>
@@ -232,7 +231,7 @@ const Home = ({ setCurrentPage, setSelectedProperty }) => {
       </div>
 
       {/* Featured Banner Section */}
-      <div className="max-w-7xl mx-auto px-4 py-20">
+      <div className="max-w-7xl mx-auto px-4 py-32">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
           <div>
             <h2 className="text-4xl font-bold mb-6 text-gray-800">Luxury Living Redefined</h2>
@@ -281,7 +280,7 @@ const Home = ({ setCurrentPage, setSelectedProperty }) => {
         </div>
       </div>
 
-            {/* Newsletter Section */}
+      {/* Newsletter Section */}
       <div className="bg-gradient-to-r from-emerald-600 to-green-600 py-16 rounded-3xl max-w-7xl mx-auto mx-4 mb-20">
         <div className="text-center">
           <h2 className="text-3xl font-bold text-white mb-4">Stay Updated with New Listings</h2>
@@ -298,7 +297,6 @@ const Home = ({ setCurrentPage, setSelectedProperty }) => {
           </div>
         </div>
       </div>
-
     </div>
   );
 };

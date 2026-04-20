@@ -16,7 +16,7 @@ export default function App() {
   const [selectedProperty, setSelectedProperty] = useState(null);
 
   return (
-    <div className="flex flex-col min-h-screen">
+    <div className="flex flex-col min-h-screen bg-white">
       {/* GLOBAL STYLES */}
       <style>{`
         * {
@@ -85,8 +85,11 @@ export default function App() {
       {/* NAVBAR */}
       <Navbar currentPage={currentPage} setCurrentPage={setCurrentPage} />
 
+      {/* NAVBAR SPACER - IMPORTANT! */}
+      <div className="h-20"></div>
+
       {/* PAGES */}
-      <main className="flex-1 pt-20">
+      <main className="flex-1">
         {currentPage === 'Home' && (
           <Home
             setCurrentPage={setCurrentPage}

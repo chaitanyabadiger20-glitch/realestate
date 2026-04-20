@@ -32,7 +32,7 @@ const About = () => {
   }, []);
 
   return (
-    <div className="pt-36 pb-20 bg-gradient-to-b from-white via-emerald-50 to-white">
+    <div className="pt-0 pb-20 bg-gradient-to-b from-white via-emerald-50 to-white">
       <div className="max-w-7xl mx-auto px-4">
         {/* Header */}
         <div className="text-center mb-16">

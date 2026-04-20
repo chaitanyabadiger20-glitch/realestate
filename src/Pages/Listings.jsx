@@ -40,7 +40,7 @@ const Listings = ({ setCurrentPage, setSelectedProperty }) => {
   }, [filters]);
 
   return (
-    <div className="pt-36 pb-20 bg-gradient-to-b from-emerald-50 to-white">
+    <div className="pt-0 pb-20 bg-gradient-to-b from-emerald-50 to-white">
       <div className="max-w-7xl mx-auto px-4">
         <h1 className="text-5xl font-bold mb-2">
           <span className="bg-gradient-to-r from-emerald-700 to-green-600 bg-clip-text text-transparent">Premium Properties</span>

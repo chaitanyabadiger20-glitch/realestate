@@ -1,4 +1,3 @@
-
 // ============================================================================
 // MOCK DATA - Nature-Inspired Property Listings
 // ============================================================================
@@ -6,7 +5,7 @@ export const properties = [
   {
     id: 1,
     title: "Serene Valley Estate",
-    price: 850000,
+    price: 8500000,
     location: "Green Hills, Bengaluru",
     beds: 4,
     baths: 3,
@@ -24,7 +23,7 @@ export const properties = [
   {
     id: 2,
     title: "Botanical Garden Residence",
-    price: 620000,
+    price: 6200000,
     location: "Whitefield, Bengaluru",
     beds: 3,
     baths: 2,
@@ -42,13 +41,13 @@ export const properties = [
   {
     id: 3,
     title: "Mahogany Forest Retreat",
-    price: 1250000,
+    price: 12500000,
     location: "Koramangala, Bengaluru",
     beds: 5,
     baths: 4,
     area: 4800,
-    image: "url('https://images.unsplash.com/photo-1613490900233-141c5560154e?w=800&q=80')",
-    images: ["url('https://images.unsplash.com/photo-1613490900233-141c5560154e?w=1000&q=80')", "url('https://images.unsplash.com/photo-1606508160384-f7f69ed9c5a1?w=1000&q=80')", "url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1000&q=80')"],
+    image: "url('https://tse3.mm.bing.net/th/id/OIP.Gs1CWePX3QEmvurH6mVvogHaE8?pid=Api&h=220&P=0')",
+    images: ["url('https://tse3.mm.bing.net/th/id/OIP.ZBD_rYHAUiAVPD8YNDl75AHaE4?pid=Api&h=220&P=0')", "url('https://images.unsplash.com/photo-1606508160384-f7f69ed9c5a1?w=1000&q=80')", "url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1000&q=80')"],
     type: "Palace Villa",
     badge: "Premium",
     amenities: ["Infinity Pool", "Home Theater", "Golf Course", "Tennis Court", "Observatory"],
@@ -60,12 +59,12 @@ export const properties = [
   {
     id: 4,
     title: "Riverside Eco-Haven",
-    price: 520000,
+    price: 5200000,
     location: "Indiranagar, Bengaluru",
     beds: 2,
     baths: 2,
     area: 1400,
-    image: "url('https://images.unsplash.com/photo-1600047910116-f6b3d92b82fc?w=800&q=80')",
+    image: "url('https://tse3.mm.bing.net/th/id/OIP.hrfN1V6wks3-dtwqWViUwgHaE7?pid=Api&h=220&P=0')",
     images: ["url('https://images.unsplash.com/photo-1600047910116-f6b3d92b82fc?w=1000&q=80')", "url('https://images.unsplash.com/photo-1600573472550-8090b5e9cb00?w=1000&q=80')", "url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1000&q=80')"],
     type: "Modern Apartment",
     badge: "New",
@@ -78,7 +77,7 @@ export const properties = [
   {
     id: 5,
     title: "Lavender Fields Manor",
-    price: 780000,
+    price: 7800000,
     location: "Sarjapur, Bengaluru",
     beds: 3,
     baths: 2.5,
@@ -96,12 +95,12 @@ export const properties = [
   {
     id: 6,
     title: "Cedar Haven Penthouse",
-    price: 2100000,
+    price: 21000000,
     location: "Bangalore Downtown, Bengaluru",
     beds: 4,
     baths: 3.5,
     area: 5500,
-    image: "url('https://images.unsplash.com/photo-1600607687645-6be0ce8b7cf0?w=800&q=80')",
+    image: "url('https://tse2.mm.bing.net/th/id/OIP.Lmdp0yY2NS3vE1vMAbE-iwHaE8?pid=Api&h=220&P=0')",
     images: ["url('https://images.unsplash.com/photo-1600607687645-6be0ce8b7cf0?w=1000&q=80')", "url('https://images.unsplash.com/photo-1600573472550-8090b5e9cb00?w=1000&q=80')", "url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1000&q=80')"],
     type: "Luxury Penthouse",
     badge: "Iconic",
@@ -114,12 +113,12 @@ export const properties = [
   {
     id: 7,
     title: "Emerald Springs Estate",
-    price: 950000,
+    price: 9500000,
     location: "Sarjapur Road, Bengaluru",
     beds: 4,
     baths: 3,
     area: 3800,
-    image: "url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80')",
+    image: "url('https://tse4.mm.bing.net/th/id/OIF.leVrfbJw7IGNr1xlUOL2fA?pid=Api&h=220&P=0')",
     images: ["url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1000&q=80')", "url('https://images.unsplash.com/photo-1576941089067-2de3dd663e4a?w=1000&q=80')", "url('https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1000&q=80')"],
     type: "Luxury Villa",
     badge: "Popular",
@@ -132,7 +131,7 @@ export const properties = [
   {
     id: 8,
     title: "Mountain Peak Residence",
-    price: 1100000,
+    price: 11000000,
     location: "Nandi Hills, Bengaluru",
     beds: 5,
     baths: 4,
@@ -150,12 +149,12 @@ export const properties = [
   {
     id: 9,
     title: "Sunlit Urban Sanctuary",
-    price: 680000,
+    price: 6800000,
     location: "Bellandur, Bengaluru",
     beds: 3,
     baths: 2,
     area: 2100,
-    image: "url('https://images.unsplash.com/photo-1600573472550-8090b5e9cb00?w=800&q=80')",
+    image: "url('https://tse1.mm.bing.net/th/id/OIP.8hG-ifq4QRz5IopgBbjgpwHaEO?pid=Api&h=220&P=0')",
     images: ["url('https://images.unsplash.com/photo-1600573472550-8090b5e9cb00?w=1000&q=80')", "url('https://images.unsplash.com/photo-1600607687645-6be0ce8b7cf0?w=1000&q=80')", "url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1000&q=80')"],
     type: "Contemporary Apartment",
     badge: "Trending",
@@ -168,12 +167,12 @@ export const properties = [
   {
     id: 10,
     title: "Tranquil Garden Villa",
-    price: 720000,
+    price: 7200000,
     location: "Marathahalli, Bengaluru",
     beds: 3,
     baths: 2.5,
     area: 2500,
-    image: "url('https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&q=80')",
+    image: "url('https://tse1.mm.bing.net/th/id/OIP.x9MpiLAfUBbonhqu11pwOAHaEK?pid=Api&h=220&P=0')",
     images: ["url('https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1000&q=80')", "url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1000&q=80')", "url('https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=1000&q=80')"],
     type: "Garden Villa",
     badge: "Updated",
@@ -186,12 +185,12 @@ export const properties = [
   {
     id: 11,
     title: "Emerald Court Luxury Apartments",
-    price: 580000,
+    price: 5800000,
     location: "Indiranagar, Bengaluru",
     beds: 2,
     baths: 2,
     area: 1600,
-    image: "url('https://images.unsplash.com/photo-1600047910116-f6b3d92b82fc?w=800&q=80')",
+    image: "url('https://tse2.mm.bing.net/th/id/OIP.aHLp9c9m574haiIHGvyLIgHaE7?pid=Api&h=220&P=0')",
     images: ["url('https://images.unsplash.com/photo-1600047910116-f6b3d92b82fc?w=1000&q=80')", "url('https://images.unsplash.com/photo-1600573472550-8090b5e9cb00?w=1000&q=80')", "url('https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1000&q=80')"],
     type: "Luxury Apartment",
     badge: "Verified",
@@ -204,12 +203,12 @@ export const properties = [
   {
     id: 12,
     title: "Summit Sky Penthouse",
-    price: 1850000,
+    price: 18500000,
     location: "Whitefield, Bengaluru",
     beds: 4,
     baths: 3,
     area: 5000,
-    image: "url('https://images.unsplash.com/photo-1600607687645-6be0ce8b7cf0?w=800&q=80')",
+    image: "url('https://tse3.mm.bing.net/th/id/OIP.cXhy4ju1ZwsCl-rpIpEgSQHaDt?pid=Api&h=220&P=0')",
     images: ["url('https://images.unsplash.com/photo-1600607687645-6be0ce8b7cf0?w=1000&q=80')", "url('https://images.unsplash.com/photo-1600573472550-8090b5e9cb00?w=1000&q=80')", "url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1000&q=80')"],
     type: "Penthouse",
     badge: "Luxury",
@@ -222,13 +221,14 @@ export const properties = [
 ];
 
 export const agents = [
-  { id: 1, name: "Aria Sharma", listings: 24, rating: 4.8, image: "url('https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&q=80')", phone: "+91 98765 43210", experience: "8 years", specialty: "Luxury Villas" },
-  { id: 2, name: "Rohan Desai", listings: 31, rating: 4.9, image: "url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80')", phone: "+91 98765 43211", experience: "10 years", specialty: "Eco Homes" },
+  { id: 1, name: "Aria Sharma", listings: 24, rating: 4.8, image: "url('https://tse4.mm.bing.net/th/id/OIP.CyXKyvpiZT8SqysJeFYjIQAAAA?pid=Api&h=220&P=0')", phone: "+91 98765 43210", experience: "8 years", specialty: "Luxury Villas" },
+  { id: 2, name: "Rohan Desai", listings: 31, rating: 4.9, image: "url('https://tse1.mm.bing.net/th/id/OIP.43WfIT7EDL_-J_PohETUGQHaLH?pid=Api&h=220&P=0')", phone: "+91 98765 43211", experience: "10 years", specialty: "Eco Homes" },
   { id: 3, name: "Priya Saxena", listings: 42, rating: 5.0, image: "url('https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&q=80')", phone: "+91 98765 43212", experience: "12 years", specialty: "Premium Properties" },
-  { id: 4, name: "Vikram Patel", listings: 28, rating: 4.7, image: "url('https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&q=80')", phone: "+91 98765 43213", experience: "9 years", specialty: "Urban Apartments" },
-  { id: 5, name: "Neha Gupta", listings: 19, rating: 4.8, image: "url('https://images.unsplash.com/photo-1507539332150-34c984f86313?w=400&q=80')", phone: "+91 98765 43214", experience: "6 years", specialty: "Farm Properties" },
-  { id: 6, name: "Aditya Kumar", listings: 37, rating: 4.9, image: "url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80')", phone: "+91 98765 43215", experience: "11 years", specialty: "Penthouses" },
+  { id: 4, name: "Vikram Patel", listings: 28, rating: 4.7, image: "url('http://i1.rgstatic.net/ii/profile.image/272203103076355-1441909685345_Q512/Vikram-Patil-13.jpg')", phone: "+91 98765 43213", experience: "9 years", specialty: "Urban Apartments" },
+  { id: 5, name: "Neha Gupta", listings: 19, rating: 4.8, image: "url('https://tse1.mm.bing.net/th/id/OIP.Hkl2-tV6dDnGsr3M-fT0ZQHaE8?pid=Api&h=220&P=0')", phone: "+91 98765 43214", experience: "6 years", specialty: "Farm Properties" },
+  { id: 6, name: "Aditya Kumar", listings: 37, rating: 4.9, image: "url('https://tse2.mm.bing.net/th/id/OIP.JontZxkJBR0bED31mNJGxQHaEc?pid=Api&h=220&P=0')", phone: "+91 98765 43215", experience: "11 years", specialty: "Penthouses" },
 ];
+
 export const testimonials = [
   {
     name: "Rahul Sharma",
@@ -236,6 +236,20 @@ export const testimonials = [
     rating: 5,
     text: "Amazing experience! Found my dream home.",
     image: "url('https://randomuser.me/api/portraits/men/1.jpg')"
+  },
+  {
+    name: "Priya Patel",
+    role: "Property Investor",
+    rating: 5,
+    text: "Best investment decision. Excellent support team.",
+    image: "url('https://randomuser.me/api/portraits/women/2.jpg')"
+  },
+  {
+    name: "Vikram Singh",
+    role: "Home Buyer",
+    rating: 5,
+    text: "Professional service, found perfect home quickly.",
+    image: "url('https://randomuser.me/api/portraits/men/3.jpg')"
   }
 ];
 
@@ -251,6 +265,7 @@ export const features = [
   { icon: "⚡", title: "Smart Tech", desc: "Modern automation" },
   { icon: "🏡", title: "Premium Living", desc: "Luxury lifestyle" }
 ];
+
 export const navItems = [
   'Home',
   'Listings',
@@ -271,22 +286,21 @@ export const teamMembers = [
     name: "Aria Sharma",
     role: "CEO",
     desc: "Visionary leader with 10+ years in real estate.",
-    image: "url('https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&q=80')"
+    image: "url('https://tse2.mm.bing.net/th/id/OIP.yhp7m9yyufVIWIsZ_4GbwgHaHa?pid=Api&h=220&P=0')"
   },
   {
     name: "Rohan Desai",
     role: "CTO",
     desc: "Expert in smart housing technologies.",
-    image: "url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80')"
+    image: "url('https://tse3.mm.bing.net/th/id/OIP.ocEXrSo5wXZL1_S90IrEvgHaJQ?pid=Api&h=220&P=0')"
   },
   {
     name: "Priya Saxena",
     role: "Head of Design",
     desc: "Designing sustainable luxury homes.",
-    image: "url('https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&q=80')"
+    image: "url('https://tse4.mm.bing.net/th/id/OIP.wnNfvKRH9kbWDJ2Vkois3AHaHa?pid=Api&h=220&P=0')"
   }
 ];
-
 
 export const projectGallery = [
   "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80",
@@ -294,23 +308,24 @@ export const projectGallery = [
   "https://images.unsplash.com/photo-1600607687645-6be0ce8b7cf0?w=800&q=80",
   "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&q=80"
 ];
+
 export const branches = [
   {
-    city: "Bengaluru",
+    location: "Bengaluru",
     address: "MG Road, Bengaluru, Karnataka",
     phone: "+91 98765 40001",
     email: "blr@verdanthomes.com",
     hours: "Mon - Sat: 9AM - 7PM"
   },
   {
-    city: "Mumbai",
+    location: "Mumbai",
     address: "Bandra West, Mumbai, Maharashtra",
     phone: "+91 98765 40002",
     email: "mum@verdanthomes.com",
     hours: "Mon - Sat: 9AM - 7PM"
   },
   {
-    city: "Delhi",
+    location: "Delhi",
     address: "Connaught Place, New Delhi",
     phone: "+91 98765 40003",
     email: "del@verdanthomes.com",

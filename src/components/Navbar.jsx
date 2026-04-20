@@ -10,7 +10,7 @@ const Navbar = ({ currentPage, setCurrentPage }) => {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <nav className="fixed w-full top-0 z-50 backdrop-blur-md bg-white/95 border-b border-emerald-100 shadow-lg">
+   <nav className="fixed w-full top-0 z-50 bg-white border-b-2 border-emerald-100 shadow-xl">
       <div className="max-w-full mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
           <div 
